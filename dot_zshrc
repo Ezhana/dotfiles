@@ -1,0 +1,8 @@
+for _config in ~/.zsh/*.zsh(N); do
+  source "$_config"
+done
+unset _config
+
+if [[ -r ~/.zshrc.local ]]; then
+  source ~/.zshrc.local
+fi

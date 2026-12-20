@@ -1,0 +1,5 @@
+[tools]
+flutter = "stable"
+node = "lts"
+pnpm = "latest"
+rust = "stable"
