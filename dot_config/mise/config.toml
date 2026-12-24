@@ -1,5 +1,6 @@
 [tools]
 flutter = "stable"
+go = "latest"
 node = "lts"
 pnpm = "latest"
 rust = "stable"
